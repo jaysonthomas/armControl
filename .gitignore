@@ -49,3 +49,9 @@ qtcreator-*
 
 # Catkin custom files
 CATKIN_IGNORE
+
+ws1/
+.vscode/
+ws2/install/
+ws2/log/
+ws2/build/
