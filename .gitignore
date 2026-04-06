@@ -50,8 +50,10 @@ qtcreator-*
 # Catkin custom files
 CATKIN_IGNORE
 
+# Unwanted ROS2 files.
 ws1/
 .vscode/
 ws2/install/
 ws2/log/
 ws2/build/
+
